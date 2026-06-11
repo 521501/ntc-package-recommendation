@@ -1,16 +1,31 @@
-# React + Vite
+NTC Package Recommendation App (Frontend)
+This project is a frontend application built with React and Vite, designed to provide an interface for the NTC Package Recommendation system.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Overview
+This application features a dynamic, responsive "Live Comparison Table" that allows users to view and compare different telecom packages.
 
-Currently, two official plugins are available:
+Note: This repository contains the frontend implementation only. The backend API integration will be handled by the company's dedicated backend team.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Technologies
+Framework: React
 
-## React Compiler
+Build Tool: Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Language: JavaScript/JSX
 
-## Expanding the ESLint configuration
+How to Run Locally
+Clone the repository:
+git clone [https://github.com/521501/ntc-package-recommendation.git](https://github.com/521501/ntc-package-recommendation.git)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install dependencies:
+npm install
+
+Start the development server:
+npm run dev
+
+Features
+Dynamic package comparison.
+
+Live comparison table for easy data, price, and feature analysis.
+
+Responsive design for various device sizes.
