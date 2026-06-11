@@ -1,0 +1,136 @@
+
+:root {
+  --brand-primary: #003893;      /* Header & Primary Backgrounds */
+  --brand-action: #FF9900;       /* Primary Action Buttons and Progress Indicators */
+  --brand-secondary: #F0F4F8;    /* Secondary Backgrounds and Cards */
+  --text-on-dark: #FFFFFF;       /* Text/Icons on dark backgrounds */
+  --text-on-light: #333333;      /* Text/Icons on light backgrounds */
+  
+  --accent: var(--brand-action);
+  --accent-bg: rgba(255, 153, 0, 0.1);
+  --accent-border: rgba(255, 153, 0, 0.5);
+  --border: #dee2e6;
+}
+
+/* --- Global Resets & Text Color --- */
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text-on-light);
+  background-color: var(--brand-secondary) !important;
+}
+
+/* --- Bootstrap Overrides --- */
+.bg-primary { background-color: var(--brand-primary) !important; }
+.bg-light, .bg-white { background-color: var(--brand-secondary) !important; }
+
+.card {
+  background-color: var(--brand-secondary);
+  border-color: rgba(0,0,0,0.05);
+}
+
+.btn-primary {
+  background-color: var(--brand-action) !important;
+  border-color: var(--brand-action) !important;
+  color: var(--text-on-dark) !important;
+}
+
+.btn-primary:hover {
+  background-color: #E68A00 !important;
+  border-color: #E68A00 !important;
+  filter: brightness(0.9);
+}
+
+.form-range { accent-color: var(--brand-action); }
+.form-range::-webkit-slider-thumb { background: var(--brand-action) !important; }
+
+/* --- Text Contrast & Typography --- */
+.text-white { color: var(--text-on-dark) !important; }
+
+header .text-white-50 {
+  color: var(--text-on-dark) !important;
+  font-weight: bold;
+  font-size: 0.9rem !important;
+}
+
+.text-secondary, .text-muted, .card-title, .form-label {
+  color: var(--text-on-light) !important;
+}
+
+.text-success { color: #003366 !important; }
+
+/* --- Custom Component Refinements --- */
+.budget-container {
+  background-color: rgba(0, 56, 147, 0.03);
+  border: 1px solid rgba(0, 56, 147, 0.1);
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.badge.bg-info { background-color: var(--brand-primary) !important; color: var(--text-on-dark) !important; }
+.badge.bg-light { background-color: var(--text-on-dark) !important; color: var(--brand-primary) !important; border: 1px solid var(--brand-primary) !important; }
+.badge.bg-primary { background-color: var(--brand-action) !important; color: var(--text-on-dark) !important; }
+
+.form-select:focus {
+  border-color: var(--brand-action) !important;
+  box-shadow: 0 0 0 0.25rem rgba(255, 153, 0, 0.25) !important;
+}
+
+/* --- Interactive Elements --- */
+.btn {
+  background-color: var(--brand-secondary);
+  border: 1px solid #dee2e6;
+  color: var(--text-on-light);
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: var(--brand-action);
+  color: var(--text-on-dark);
+  border-color: var(--brand-action);
+}
+
+.spinner-grow.text-primary { color: var(--brand-action) !important; }
+
+.counter {
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+  margin-bottom: 24px;
+}
+
+/* --- Full Viewport App Shell --- */
+.app-viewport {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* Fixes the page */
+}
+
+.app-header {
+  flex-shrink: 0;
+}
+
+.app-main-layout {
+  display: flex;
+  flex: 1;
+  overflow: hidden; 
+}
+
+.sidebar-fixed {
+  width: 350px;
+  flex-shrink: 0;
+  overflow-y: auto;
+}
+
+.content-column-scrollable {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.app-footer {
+  flex-shrink: 0;
+}
